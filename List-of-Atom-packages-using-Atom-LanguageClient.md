@@ -23,3 +23,4 @@ Here are the known Atom packages that are using atom-languageclient today;
 - [Vue](https://github.com/rwatts3/atom-ide-vue) provides Vue language support using the [Vue Language Server](https://www.npmjs.com/package/vue-language-server)
 - [Erlang](https://github.com/Juliusan/ide-erlang) provides Erlang language support using the [Erlang Language Server](https://erlang-ls.github.io/)
 - [Apache Camel](https://github.com/camel-tooling/camel-lsp-client-atom) provides Apache Camel language support using [Apache Camel Language Server](https://github.com/camel-tooling/camel-language-server)
+- [Gopls](https://github.com/MordFustang21/ide-gopls) provides Go language support using the [Go language server](https://pkg.go.dev/golang.org/x/tools/gopls).
